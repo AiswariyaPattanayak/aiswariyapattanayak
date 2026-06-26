@@ -48,7 +48,7 @@ My academic and project experience spans the full development lifecycle: from da
 
 I approach every problem with a product engineering mindset: performance, security, and user impact are never afterthoughts.
 
-**Open To:** Entry-level AI/ML Engineering roles · Software Engineering (Full Stack/Backend) · Graduate Trainee / Associate Engineer positions · Open Source Contributions
+**Open To:** Entry-level AI/ML Engineering roles · Software Engineering (Full Stack/Backend) · Data Analyst · Open Source Contributions
 
 ---
 
